@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "V2rr84/xYus=",
+  "success": true,
+  "projectFilePath": "D:\\GS_Micro\\GS_Micro.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\labsfiap\\.nuget\\packages\\dapper\\2.1.66\\dapper.2.1.66.nupkg.sha512",
+    "C:\\Users\\labsfiap\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.5\\microsoft.aspnetcore.openapi.9.0.5.nupkg.sha512",
+    "C:\\Users\\labsfiap\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}

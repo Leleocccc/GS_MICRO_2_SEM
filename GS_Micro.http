@@ -1,0 +1,6 @@
+@GS_Micro_HostAddress = http://localhost:5103
+
+GET {{GS_Micro_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
