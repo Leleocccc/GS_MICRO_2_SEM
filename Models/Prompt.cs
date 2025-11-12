@@ -1,5 +1,3 @@
-using System;
-
 namespace GS_Micro.Models
 {
     public class Prompt
